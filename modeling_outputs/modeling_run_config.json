@@ -1,0 +1,88 @@
+{
+  "selected_model": "Tuned Ridge Regression",
+  "target": "sales",
+  "horizon": 28,
+  "folds": {
+    "A": [
+      1830,
+      1857
+    ],
+    "B": [
+      1858,
+      1885
+    ],
+    "final": [
+      1886,
+      1913
+    ]
+  },
+  "features": [
+    "lag_28",
+    "lag_35",
+    "lag_42",
+    "lag_56",
+    "roll_mean_7",
+    "roll_mean_28",
+    "roll_mean_56",
+    "roll_std_28",
+    "roll_max_28",
+    "roll_zero_frac_28",
+    "wd_mean_4",
+    "wd_mean_8",
+    "momentum_7_28",
+    "sell_price",
+    "price_chg_7",
+    "price_chg_28",
+    "price_vs_avg28",
+    "price_vs_max",
+    "on_discount",
+    "wday",
+    "month",
+    "dom",
+    "woy",
+    "doy",
+    "is_weekend",
+    "is_month_start",
+    "is_month_end",
+    "is_christmas",
+    "snap",
+    "days_to_next_event",
+    "days_since_event",
+    "wday_sin",
+    "wday_cos",
+    "month_sin",
+    "month_cos",
+    "s_mean",
+    "s_std",
+    "s_zero_rate",
+    "s_mean_price",
+    "age_days",
+    "item_id",
+    "dept_id",
+    "store_id",
+    "event_name_1",
+    "event_type_1"
+  ],
+  "final_metrics": {
+    "MAE": 1.415475511979431,
+    "RMSE": 2.6965399889315744,
+    "WAPE": 0.6992525669595435
+  },
+  "lightgbm_available": true,
+  "selected_alpha": 1000.0,
+  "ridge_solver": "lsqr",
+  "alpha_grid": [
+    0.1,
+    1.0,
+    10.0,
+    100.0,
+    1000.0
+  ],
+  "alpha_selected_on": "fold A (lowest WAPE)",
+  "train_sample_size": 300000,
+  "tuned_ridge_fold_B_metrics": {
+    "MAE": 1.4157,
+    "RMSE": 2.8321,
+    "WAPE": 0.7052
+  }
+}

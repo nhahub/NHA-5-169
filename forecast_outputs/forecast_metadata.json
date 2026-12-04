@@ -1,0 +1,40 @@
+{
+  "created": "2026-12-03T14:24:39",
+  "model": "Tuned Ridge Regression (alpha=1000), modeling_outputs/best_model.joblib (not retrained)",
+  "last_history_date": "2016-04-24",
+  "last_history_d_num": 1913,
+  "forecast_start": "2016-04-25",
+  "forecast_end": "2016-05-22",
+  "forecast_d_nums": [
+    1914,
+    1941
+  ],
+  "horizon_days": 28,
+  "n_series": 5748,
+  "n_rows": 160944,
+  "future_input_assumptions": {
+    "sell_price": "last known price on the last history day, carried forward",
+    "snap": "CA SNAP rule: day of month 1-10",
+    "events": "recurring events from history only: Cinco De Mayo (May 5), Mother's day (2nd Sunday of May), MemorialDay (last Monday of May); moving holidays not included",
+    "sales_features": "computed from sales up to the last history day only (all lags >= 28 days)"
+  },
+  "feature_parity": {
+    "rows_compared": 5907461,
+    "max_abs_difference": 3.8743019104003906e-07
+  },
+  "option_a_backtest_on_holdout": {
+    "cutoff_d_num": 1885,
+    "MAE": 1.4174437931720318,
+    "RMSE": 2.700097306011936,
+    "WAPE": 0.7002249085258767
+  },
+  "official_holdout_metrics": {
+    "MAE": 1.415475511979431,
+    "RMSE": 2.6965399889315744,
+    "WAPE": 0.6992525669595435
+  },
+  "flags": {
+    "limited_history": 2,
+    "no_sales_last_28d": 250
+  }
+}
